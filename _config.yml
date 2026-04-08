@@ -1,0 +1,18 @@
+title: "Anime News Portal 🎌"
+description: "Resumos automáticos de animes, mangás e filmes por IA."
+remote_theme: jekyll/minima
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+# Configuração para o Pipedream postar na pasta certa
+collections:
+  posts:
+    output: true
+
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
